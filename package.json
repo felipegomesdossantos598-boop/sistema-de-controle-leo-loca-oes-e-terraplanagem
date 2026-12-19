@@ -1,0 +1,10 @@
+{
+  "name": "leo-controle-servico",
+  "version": "1.0.0",
+  "description": "Sistema de Controle de Prestação de Serviço – Léo Locações e Terraplanagem",
+  "main": "server.js",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.22.1", "pg": "^8.13.0" }
+}

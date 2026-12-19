@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: leo-controle
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /saude
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: SENHA_EQUIPE
+        sync: false
+      - key: SEGREDO_SESSAO
+        generateValue: true
+      - key: NUMERO_INICIAL
+        value: "249"
